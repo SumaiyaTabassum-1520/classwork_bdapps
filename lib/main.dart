@@ -32,7 +32,7 @@ class MyHomePage extends StatefulWidget {
 class _MyHomePageState extends State<MyHomePage> {
   int counter = 0;
 
-  void _incrementCounter() {
+  void incrementCounter() {
     setState(() {
       counter++;
     });
